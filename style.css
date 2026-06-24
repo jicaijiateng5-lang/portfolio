@@ -1,0 +1,135 @@
+html{scroll-behavior: smooth;}
+
+img{width: 100%;
+    height: 400px;
+     object-fit: cover;
+}
+
+.top{padding-top:0;
+     position: relative;}
+
+   
+.logo {font-size: 56px;
+      font-family: 'Playfair Display', serif;
+  position:absolute;
+  top:50px;
+  left:70px;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.title{font-size: 40px;
+   position: absolute;
+   top: 100px;
+   left: 70px;}
+
+
+.logo,
+.title{
+  color:#fff;
+  text-shadow: 0px 0px 5px rgba(0,0,0,0.5);
+}
+
+section{padding: 60px 0px;}
+
+body{margin: 0;}
+
+.btn{position: absolute;
+    top: 285px;
+    left: 70px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+     width: 180px;
+     margin: 30px auto;
+     padding: 15px;
+     background: #A36E45;
+     color: #fff;
+     text-decoration: none;
+     border-radius: 50px;
+     text-align: center;
+     transition: all 0.3s;
+    letter-spacing: 2px;
+   font-weight: bold;}
+
+.btn:hover{background: #90563C;
+           transform: translateY(-3px);
+           box-shadow: 0 8px 20px rgba(0,0,0,0.25);}
+
+h2{text-align: center;
+   font-size: 33px;
+   letter-spacing: 3px;}
+
+p{text-align: center;
+       font-size: 18px;}
+
+.about p{font-size: 23px;
+         letter-spacing: 1.3px;}
+
+.menu-item{
+    font-size: 24px;
+   margin-bottom:35px;
+   letter-spacing: 2px;
+   color:#6B4A35;
+   display: flex;
+   justify-content: space-between;
+   max-width: 420px;
+   margin: 35px auto;
+   border-bottom: 1px solid #d8c8b8;
+}
+
+.about{background-color: #f8f4ee;}
+
+.menu{background-color: #fff;}
+
+.access{background-color: #f8f4ee;}
+
+.map{
+  width: 80%;
+  max-width: 500px;
+  display: block;
+  margin: 0 auto 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.sns{font-size: 20px;
+    color: #6B4A35;
+     text-decoration: none;
+     transition:0.2s;
+     display:block;
+     text-align: center;}
+
+.sns:hover{
+  opacity:0.7;
+}
+
+footer{text-align: center;
+    background-color: #6b4a35;
+       padding: 25px;}
+
+.footer-logo{font-family:'Playfair Display', serif;
+    color:#fff;
+    font-size:22px;
+    margin-bottom:8px;}
+    
+footer p{color: #fff;
+         font-size: 13px;
+        margin: 0;
+        letter-spacing: 1px;}
+
+nav{position: fixed;
+    top: 25px;
+    right: 25px;
+    z-index: 10;
+    background:rgba(107,74,53,0.8);
+    padding: 10px 18px;
+    border-radius: 30px;}
+
+nav a{color: #fff;
+    text-decoration: none;
+    margin: 0 12px;
+    letter-spacing: 2px;
+    font-size: 14px;
+    transition: 0.3s;}
+
+nav a:hover{opacity: 0.7;
+           border-bottom:1px solid #fff;}
